@@ -1,0 +1,22 @@
+- battery.jpg: https://www.pexels.com/photo/20046691/
+- battery-install.jpg: https://www.pexels.com/photo/33751679/
+- coldroom.jpg: https://www.pexels.com/photo/9784111/
+- consult.jpg: https://www.pexels.com/photo/5668510/
+- ducted.jpg: https://www.pexels.com/photo/36777853/
+- fridge.jpg: https://www.pexels.com/photo/29409104/
+- heatpump.jpg: https://www.pexels.com/photo/38067300/
+- home.jpg: https://www.pexels.com/photo/6186821/
+- multi.jpg: https://www.pexels.com/photo/5539540/
+- parts.jpg: https://www.pexels.com/photo/5463580/
+- rooftop.jpg: https://www.pexels.com/photo/30285845/
+- solar.jpg: https://www.pexels.com/photo/6233727/
+- solar-install.jpg: https://www.pexels.com/photo/35237908/
+- split.jpg: https://www.pexels.com/photo/16592625/
+- team.jpg: https://www.pexels.com/photo/4623508/
+- technician.jpg: https://www.pexels.com/photo/32588555/
+- hero-bg.jpg: https://www.pexels.com/photo/35105427/
+- hero-photo.jpg: https://www.pexels.com/photo/15243628/
+- range-bg.jpg: https://www.pexels.com/photo/14542856/
+ap-checklist.jpg - Pexels photo 8293635 (https://www.pexels.com/photo/checklist-on-a-clipboard-8293635/)
+mission-remote.jpg - Pexels photo 16695385 (https://www.pexels.com/photo/man-hand-holding-remote-16695385/)
+eco-building.jpg - https://www.pexels.com/photo/modern-green-building-with-solar-panels-and-greenery-37731380/ (Pexels, Krystian B)
